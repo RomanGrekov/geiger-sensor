@@ -1,0 +1,22 @@
+# OS / editor
+.DS_Store
+*.swp
+.vscode/
+
+# KiCad
+*-backups/
+*.kicad_prl
+*.lck
+\#auto_saved_files#
+_autosave-*
+fp-info-cache
+hardware/.history/
+hardware/.mcp-backups/
+
+# Autorouter tools and intermediate files (freerouting.jar is 64 MB)
+hardware/tools/
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/

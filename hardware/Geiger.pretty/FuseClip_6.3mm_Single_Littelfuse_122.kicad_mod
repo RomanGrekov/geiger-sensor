@@ -1,0 +1,60 @@
+(footprint "FuseClip_6.3mm_Single_Littelfuse_122"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Single 6.3mm (3AG) PCB fuse clip, Littelfuse 122 / Keystone 3529 style, used as SBM-20 Geiger tube end holder. Tube axis along X.")
+  (tags "fuse clip geiger tube SBM-20")
+
+  (property "Reference" "REF**" (at 0 -6 0)
+    (layer "F.SilkS")
+    (uuid "9e4cf782-6edc-48f7-aa53-6d8ac9219f46")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "FuseClip_6.3mm_Single_Littelfuse_122" (at 0 6 0)
+    (layer "F.Fab")
+    (uuid "cf795297-0029-481d-933b-aaf37c3b95a1")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "88e75507-6248-4590-aaf3-ffc7c580fd2d")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -3.5 -5)
+    (end 3.5 5)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "f202156b-bc4c-4a95-afcf-79ed5efe7c3e")
+  )
+
+  (fp_rect
+    (start -3.2 -4.7)
+    (end 3.2 4.7)
+    (stroke (width 0.12) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "1eda1e6a-f9a7-4bf6-8e78-24c05a83f96d")
+  )
+
+  (fp_rect
+    (start -3 -4.5)
+    (end 3 4.5)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "4051a261-607f-421a-b46f-45e5eb852be6")
+  )
+
+  (pad "1" thru_hole circle
+    (at 0 0)
+    (size 4 4)
+    (drill 2)
+    (layers "*.Cu" "*.Mask")
+    (uuid "818d65bd-a5b1-42df-91af-213c5038c7f5")
+  )
+
+)
